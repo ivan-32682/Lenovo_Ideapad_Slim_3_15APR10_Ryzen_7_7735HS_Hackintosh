@@ -55,4 +55,6 @@ Work EFI
 
 https://github.com/FranciumOS-org/Radeonized
 
-Проект является форком https://github.com/PiyushAdy/Thinkbook_G7_7735HS_680M_Hackintosh
+Проект является форком 
+
+https://github.com/PiyushAdy/Thinkbook_G7_7735HS_680M_Hackintosh
