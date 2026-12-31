@@ -11,7 +11,7 @@
 | **CPU** | AMD Ryzen 7 7735HS (`Rembrandt-R`, 8C/16T) | **Working** | 
 | **iGPU** | AMD Radeon 680M (`1002:1681`, `Rembrandt`) | **Working** | 
 | **Internal Display** | 1920×1200 @ 60 Hz | **Working** | 
-| **HDMI** | - | **Working** Audio don't working |
+| **HDMI** | - | **Working** |
 | **NVMe SSD** | WDC PC SN520 | **Working** | 
 | **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe | **Working** | 
 | **Bluetooth** | Realtek Bluetooth Adapter | **Working** | 
@@ -20,6 +20,7 @@
 | **Keyboard** | Standard PS/2 Keyboard | **Working** | 
 | **Embedded Controller** | ACPI EC | **Working** | 
 | **USB** | AMD USB 3.10 xHCI| **Working** | 
+| **CardReader** | O2 Micro, OZ711 SD/MMC Card Reader| **Don't working** |
 
 EFI Install
 ---
