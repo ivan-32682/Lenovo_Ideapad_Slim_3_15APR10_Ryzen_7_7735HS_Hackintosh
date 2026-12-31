@@ -10,7 +10,7 @@
 | **macOS Version** | **macOS Sequoia 15.8** | — | 
 | **CPU** | AMD Ryzen 7 7735HS (`Rembrandt-R`, 8C/16T) | **Working** | 
 | **iGPU** | AMD Radeon 680M (`1002:1681`, `Rembrandt`) | **Working** | 
-| **Internal Display** | 1920×1200 @ 60 Hz | **Working** | 
+| **Internal Display** | 1920×1200 @ 60 Hz, 1680x1050 HiDPI | **Working** | 
 | **HDMI** | - | **Working** |
 | **NVMe SSD** | WDC PC SN520 | **Working** | 
 | **Wi-Fi** | Realtek 8852CE Wi-Fi 6E PCIe | **Working** | 
